@@ -1,4 +1,4 @@
-package core;
+package csvdoctor.core;
 
 import java.io.BufferedReader;
 import java.io.FileNotFoundException;
