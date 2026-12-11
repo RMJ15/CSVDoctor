@@ -4,7 +4,7 @@ import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 
-public class CSVPrinter {
+public class CsvPrinter {
     public void printCsvFile(String namefile) {
         String file = namefile;
 

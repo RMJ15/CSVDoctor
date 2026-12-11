@@ -5,7 +5,7 @@ import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
 
-public class CSVHeaderChecker {
+public class CsvHeaderChecker {
     public void checkHeader(String fileName) {
         try (BufferedReader buffer = new BufferedReader(new FileReader(fileName))) {
             String line = buffer.readLine();

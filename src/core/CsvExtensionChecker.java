@@ -2,7 +2,7 @@ package core;
 
 import java.io.File;
 
-public class CSVExtensionChecker {
+public class CsvExtensionChecker {
     File file = null;
 
     public boolean isCsvFile(String fileName) {
