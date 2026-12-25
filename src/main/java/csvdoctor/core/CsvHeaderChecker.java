@@ -6,10 +6,11 @@ import java.io.FileReader;
 import java.io.IOException;
 
 public class CsvHeaderChecker {
-    public void checkHeader(String fileName) {
+    public String checkHeader(String fileName) {
+        String result = "";
         try (BufferedReader buffer = new BufferedReader(new FileReader(fileName))) {
             String line = buffer.readLine();
-            String result = (line != null && !line.equals("")) ? line : "Нет заголовка файла или файл пуст";
+            result = (line != null && !line.equals("")) ? line : "Нет заголовка файла или файл пуст";
 
             System.out.println(result);
 
@@ -17,8 +18,10 @@ public class CsvHeaderChecker {
             System.out.println("Нет такого файла или каталога");
 
         } catch (IOException e) {
-            throw new RuntimeException(e);
+            result = String.valueOf(new RuntimeException(e));
 
         }
+
+        return result;
     }
 }
